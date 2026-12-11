@@ -13,6 +13,14 @@ docker run -d --restart unless-stopped --log-opt max-size=10m \
 
 
 ## ref
+<!-- read -->
 + [FreshRSS](https://github.com/FreshRSS/FreshRSS/tree/edge/Docker)
 + [epub-tts](https://github.com/rafael1mc/epub-tts)
     + epub to voice
+
+<!-- podcast     -->
++ [subcast](https://github.com/joeseesun/subcast)
+
+
+<!-- knowledge -->
++ [noda](https://github.com/woodti/noda)
